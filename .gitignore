@@ -1,0 +1,14 @@
+# IDE / System
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Project
+public/assets/*.png
+!public/assets/icon-*.png
+node_modules/
+dist/
+*.log
+
+# Gemini / AI temporary files
+.gemini/
